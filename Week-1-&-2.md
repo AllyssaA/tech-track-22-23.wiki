@@ -1,4 +1,7 @@
 # Research 
+
+> _We're expecting you to conduct some research into public datasets today, and maybe explore possible ways of visualization. In addition, you're going to inspect some online and interactive visualizations and analyze them in order to decide possible methods of visualizing for your own project._
+
 This week I've done some research on datasets and API's. I've looked into the Rijksmuseum API, a Harry Potter dataset and the Spotify API. Last year I used the Harry Potter API, I tried to create a data visualisation with D3. 
 
 [Rijksmuseum API](https://data.rijksmuseum.nl/object-metadata/api/)
