@@ -4,6 +4,8 @@ The last 3 weeks of this course I was only able to attend once a week because of
 
 One of the points Vincent made was on how to add a tooltip. I was struggling early on with that. He explained how I could get it to work and showed me one of his coding examples. Another point he made was to add a filter to my visualisation and a short intro text. I applied his feedback on to the latest version of my project.
 
+If I had more time on this project I would've made a comparison between different artists, between the materials and techniques that artist A has used compared to artist B.
+
 ## What could have gone better?
 One thing that I could improve on is refactoring my code and making this project more modular so I'm not repeating pieces of code. Right now I basically got 2 blocks of code that are the same. The first part is the main function where the bar chart fills up with the first fetch of data. This is so that the chart is filled once the page is loaded.
 ```js
