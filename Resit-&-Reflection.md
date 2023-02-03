@@ -17,7 +17,7 @@ async function main() {
   drawChart(result); // Draw the chart.
 }
 ```
-The second part is when you select a different artist from the dropdown list. Which is basically the same code as in the main functon. I did not have enough time to figure out a solution for this.
+The second part is when you select a different artist from the dropdown list. Which is basically the same code as in the main function. I did not have enough time to figure out a solution for this.
 ```js
 // Redraw chart when artist get selected
 d3.select("#artists").on("change", async () => {
@@ -29,6 +29,7 @@ d3.select("#artists").on("change", async () => {
   drawChart(result); // Draw the chart.
 });
 ```
-Another thing I like to mention is the overall styling. I spent a lot of time on making the chart work and make sure to make use of the enter(), update() and exit
-## What am I proud of?
+Another thing I like to mention is the overall styling. I spent a lot of time on making the chart work and make sure to make use of the enter(), update() and exit() methods. I spent less time on styling and a lot of time on getting data in the chart.
 
+## What am I proud of?
+Being able to update and remove data from the chart and showing different types of data per artist.
