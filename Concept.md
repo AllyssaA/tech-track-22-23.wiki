@@ -6,3 +6,4 @@ My original concept was to search for an artist and have their used materials an
 
 ## Final concept
 Top 10 most used materials & techniques by an artist from the Rijksmuseum API.
+
