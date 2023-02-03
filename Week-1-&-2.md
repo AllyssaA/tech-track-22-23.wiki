@@ -117,6 +117,24 @@ Conversion intent in a nutshell:
 - buckets get pushed to GMP (and Facebook ads)
 - marketeers can use the bucket to re-target
 
+# Conclusion
+I made the decision to use the Rijksmuseum API for this project. So far I've been able to fetch and log the data that I want to use.
+
+```js
+d3.json(
+  'https://www.rijksmuseum.nl/api/nl/collection?key=0tlmzj3f&involvedMaker=Rembrandt+van+Rijn&ps=5'
+)
+  .then((data) => {
+    // console.log(data?.facets[4].facets)
+    return data?.facets[4].facets;
+  })
+  .then((data) => {
+    // console.log(data)
+    const result = data.filter((element) => element.key != 'papier');
+    return result;
+  })
+```
+
 
 
 
