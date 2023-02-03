@@ -16,3 +16,4 @@ Web API | Spotify for Developers. (n.d.). https://developer.spotify.com/document
 Bostock, M. (2022, August 31). D3 Gallery. Observable. https://observablehq.com/@d3/gallery
 
 Tech Track, C. (n.d.). GitHub - cmda-tt/course-22-23: 🎓 tech track · 2022-2023 · curriculum and syllabus 📊. GitHub. https://github.com/cmda-tt/course-22-23
+
