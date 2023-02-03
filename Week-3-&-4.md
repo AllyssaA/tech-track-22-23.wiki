@@ -57,3 +57,65 @@ Structuur - Angle, Framing, Focus, je moet samen met de klant een invalshoek (an
 
 Conceptschetsen maken - concept schetsen presenteren
 
+# Conclusion
+The past 2 weeks I worked on placing the fetched data into a bar chart. 
+
+First I defined the sizing of the chart.
+```js
+const margin = { top: 30, right: 30, bottom: 70, left: 60 },
+  width =
+    document.querySelector('#graph').clientWidth - margin.left - margin.right,
+  height =
+    document.querySelector('#graph').clientWidth - margin.top - margin.bottom;
+
+const svg = d3
+  .select('#graph')
+  .append('svg')
+  .attr('width', width + margin.left + margin.right)
+  .attr('height', height + margin.top + margin.bottom)
+  .append('g')
+  .attr('transform', `translate(${margin.left}, ${margin.top})`);
+``` 
+
+Then I needed to actually do something with the data that I've fetched the previous weeks, placing data on the x and y axis. The d.key value holds the material name and the d.value holds the amount of materials
+
+```js
+.then((data) => {
+    console.log(data);
+    const x = d3
+      .scaleBand()
+      .range([0, width])
+      .domain(data.map((d) => d.key))
+      .padding(0.5);
+    svg
+      .append('g')
+      .attr('transform', `translate(0, ${height})`)
+      .call(d3.axisBottom(x))
+      .selectAll('text')
+      .attr('transform', 'translate(-10,0)rotate(-45)')
+      .style('text-anchor', 'end')
+      .style('font-size', '16px');
+
+    const y = d3
+      .scaleLinear()
+      // Give Yaxis a minimum and max value with extent
+      .domain(d3.extent(data.map((d) => d.value)))
+      // Give de Yaxis an array with 2 elements low value to largest value
+      .domain([0, d3.max(data.map((d) => d.value))])
+      .range([height, 0]);
+    svg.append('g').call(d3.axisLeft(y));
+
+    svg
+      .selectAll('bar')
+      .data(data)
+      .enter()
+      .append('rect')
+      .attr('x', (d) => x(d.key))
+      .attr('y', (d) => y(d.value))
+      .attr('width', x.bandwidth())
+      .attr('height', (d) => height - y(d.value))
+      .attr('fill', "#ffcc00");
+  });
+
+```
+
